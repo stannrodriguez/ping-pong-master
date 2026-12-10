@@ -16,7 +16,7 @@
     "@react-three/fiber": "^9.1.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-router-dom": "^7.5.0",
+    "react-router-dom": "7.18.5",
     "three": "^0.175.0",
     "zustand": "^5.0.0"
   },
@@ -33,7 +33,23 @@
     "tailwindcss": "^4.1.0",
     "typescript": "~5.8.0",
     "typescript-eslint": "^8.30.0",
-    "vite": "^6.3.0",
-    "vitest": "^4.1.10"
+    "vite": "6.4.5",
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "@babel/core": "7.29.6",
+    "@humanfs/node": "0.16.8",
+    "baseline-browser-mapping": "2.11.0",
+    "brace-expansion@^1.1.7": "1.1.21",
+    "brace-expansion@^5.0.0": "5.0.12",
+    "browserslist": "4.28.7",
+    "cross-spawn": "7.1.1",
+    "fflate@^0.6.9": "0.6.11",
+    "fflate@~0.8.2": "0.8.3",
+    "js-yaml": "4.3.2",
+    "nanoid": "3.3.18",
+    "postcss": "8.5.23",
+    "source-map-js": "1.2.2",
+    "minimatch@>=7 <11.0.10": "11.0.10"
   }
 }
